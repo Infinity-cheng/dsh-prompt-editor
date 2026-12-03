@@ -68,13 +68,17 @@ readme = readme.replaceAll('（本次）', '')
 // repeat that block (its whole install section already names the alias).
 readme = readme.replace(/短名发行版（独立版本线[\s\S]*?```text\ndsh-prompt-editor@[^\n]*\n```\n?/, '')
 readme = readme.replace(/\n{3,}/g, '\n\n')
-const aliasChangelog = `### 0.1.0 独立发行\n\n- 首次发布 \`${alias}\`，功能对应 scoped \`${scoped}@${aliasVersion.basedOn}\`。\n- 短名包从此使用独立版本线；下面的 0.5.x 条目属于旧 scoped 包历史。\n\n`
-readme = readme.replace(/^### 0\.5\./m, aliasChangelog + '### 0.5.')
+// A new package should read as a first release, not as a fork with legacy
+// version history. Replace the canonical 0.5.x changelog with one consolidated
+// 0.1.0 section and remove the old roadmap entry.
+const aliasChangelog = fs.readFileSync(path.join(root, 'scripts', 'alias-changelog.md'), 'utf8')
+readme = readme.replace(/### 0\.5\.[\s\S]*?(?=## 限制)/, aliasChangelog + '\n')
+readme = readme.replace(/- \*\*0\.5\.0\*\*：.*\n/, '- **0.1.0（已完成）**：首次发布，包含上述全部能力。\n')
 const marker = '它只改草稿——**不发送、不执行**。'
 if (!readme.includes(marker)) throw new Error('README marker not found')
 readme = readme.replace(
   marker,
-  `> 这是 \`${alias}\` 独立发行版，版本线从 ${aliasVersion.version} 开始（对应 scoped ${scoped}@${aliasVersion.basedOn}）。旧包仍在维护，二者不要同时安装。\n\n${marker}`,
+  `> 当前版本：${aliasVersion.version}。仅改写草稿，不发送、不执行。\n\n${marker}`,
 )
 fs.writeFileSync(path.join(out, 'README.md'), readme)
 
