@@ -34,7 +34,7 @@
   },
   "plugins": [
     {
-      "name": "@infinity_cheng/dsh-prompt-editor",
+      "name": "dsh-prompt-editor",
       "title": {
         "en": "Prompt Editor",
         "zh": "提示词增强"
@@ -67,8 +67,8 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
-          "publishTimestamp": 1796318303,
+          "version": "0.1.0",
+          "publishTimestamp": 1796319893,
           "source": {
             "type": "npm"
           },

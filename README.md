@@ -34,6 +34,12 @@
 @infinity_cheng/dsh-prompt-editor
 ```
 
+短名发行版（独立版本线，功能相同，不要与 scoped 包同时安装）：
+
+```text
+dsh-prompt-editor@0.1.0
+```
+
 ### 自定义插件索引
 
 DSH 0.2.x 没有官方公共索引；可以先启用自定义索引，再在「发现」里添加：
