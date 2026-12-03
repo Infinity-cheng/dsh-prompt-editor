@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "提示词增强",
+    "description": "在输入框旁改写草稿：选区感知、流式预览、确认后替换；不发送、不执行。"
+  },
+  "button": {
+    "label": "增强",
+    "title": "改写草稿（不发送）",
+    "references": "含引用块：选中不含引用块的一段再增强",
+    "shortcut": "快捷键：{combo}"
+  },
+  "dialog": {
+    "title": "提示词增强",
+    "original": "原文",
+    "enhanced": "改写结果",
+    "selection": "已选中 {count} 字符",
+    "whole": "全文",
+    "mode": "规则",
+    "cancel": "取消",
+    "retry": "重试",
+    "accept": "替换输入框",
+    "unchanged": "原文已足够清楚，不需要修改。",
+    "unchangedShort": "无需修改",
+    "loading": "正在改写…",
+    "failed": "未生成结果",
+    "close": "关闭",
+    "warnings": "校验提示",
+    "replaceSelection": "替换选中",
+    "replaceWhole": "替换全文",
+    "fallback": "改写未通过校验，已保留原文。",
+    "fallbackShort": "改写未通过",
+    "done": "改写完成（{count} 条提示）",
+    "hostMissing": "Host 路由未加载（HTTP 404）。请完全退出并重新打开 DeepSeek Harness，让 Host 加载 0.2.x。",
+    "chipsSelect": "草稿含引用块。请先选中一段不含引用块的文字，再点增强。",
+    "chipsOverlap": "选区包含引用块。请重新选择不含引用块的一段；引用块会原样保留。",
+    "view": "显示方式",
+    "viewDiff": "差异",
+    "viewSide": "对照",
+    "diffTitle": "原文 → 改写",
+    "diffLegend": "删除 / 新增",
+    "copy": "复制",
+    "copied": "已复制",
+    "stop": "停止",
+    "stopped": "已停止生成"
+  },
+  "settings": {
+    "nav": "提示词增强",
+    "title": "提示词增强",
+    "intro": "默认规则保存到当前 DSH profile，输入框按钮和 Agent 工具共用。",
+    "mode": "默认规则",
+    "modeHint": "意图优先会补全成任务说明；最小改动只消除歧义。",
+    "persisted": "保存后写入当前 profile 的插件配置，换浏览器或清缓存都不会丢。",
+    "saving": "保存中…",
+    "saveError": "保存失败：{message}",
+    "modelTitle": "增强模型",
+    "modelHint": "关闭时跟随当前会话模型；开启后固定使用下面的模型。",
+    "useCustomModel": "使用增强专用模型",
+    "modelLoading": "正在读取模型…",
+    "modelLoadError": "模型目录读取失败",
+    "modelPlaceholder": "跟随当前会话模型",
+    "modelChoose": "请选择模型",
+    "savedModel": "已保存：{model}（当前未启用）"
+  },
+  "undo": {
+    "done": "已替换",
+    "action": "撤销",
+    "close": "关闭撤销提示"
+  }
+}

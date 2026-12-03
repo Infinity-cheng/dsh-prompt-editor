@@ -1,0 +1,7 @@
+# Example overlay: load the plugin without installing it as a bundle.
+# Replace the absolute path if the directory moved.
+- insert:
+    - id: prompt-editor-local
+      name: '/Users/wu/Desktop/dsh-prompt-editor/index.js'
+      config:
+        defaultMode: intent-first

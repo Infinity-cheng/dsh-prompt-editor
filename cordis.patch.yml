@@ -1,0 +1,8 @@
+# This bundle inserts the prompt editor's tools into a profile.
+- insert:
+    - id: prompt-editor
+      name: '@infinity_cheng/dsh-prompt-editor'
+      config:
+        defaultMode: intent-first
+        maxDraftChars: 20000
+        maxContextChars: 4000

@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Prompt editor",
+    "description": "Rewrite a composer draft beside the input: selection-aware, streaming preview, replace after confirmation. Never sends or executes."
+  },
+  "button": {
+    "label": "Enhance",
+    "title": "Rewrite the draft without sending it",
+    "references": "References present: select a passage without chips, then enhance",
+    "shortcut": "Shortcut: {combo}"
+  },
+  "dialog": {
+    "title": "Prompt editor",
+    "original": "Original",
+    "enhanced": "Rewritten",
+    "selection": "{count} characters selected",
+    "whole": "Whole draft",
+    "mode": "Rule",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "accept": "Replace draft",
+    "unchanged": "The draft is already clear; no change is needed.",
+    "unchangedShort": "No change",
+    "loading": "Rewriting…",
+    "failed": "No result",
+    "close": "Close",
+    "warnings": "Checks",
+    "replaceSelection": "Replace selection",
+    "replaceWhole": "Replace draft",
+    "fallback": "The rewrite failed validation; the original draft was kept.",
+    "fallbackShort": "Rewrite failed",
+    "done": "Rewrite complete ({count} checks)",
+    "hostMissing": "Host route is not loaded (HTTP 404). Fully quit and reopen DeepSeek Harness so the Host loads 0.2.x.",
+    "chipsSelect": "This draft has reference chips. Select a passage that contains no chip, then enhance.",
+    "chipsOverlap": "The selection contains a reference chip. Select a passage without chips; chips are preserved.",
+    "view": "View",
+    "viewDiff": "Diff",
+    "viewSide": "Side by side",
+    "diffTitle": "Original → rewritten",
+    "diffLegend": "removed / added",
+    "copy": "Copy",
+    "copied": "Copied",
+    "stop": "Stop",
+    "stopped": "Stopped"
+  },
+  "settings": {
+    "nav": "Prompt editor",
+    "title": "Prompt editor",
+    "intro": "The default rule is saved in the current DSH profile and shared by the composer button and the Agent tool.",
+    "mode": "Default rule",
+    "modeHint": "Intent-first expands a thin draft; strict only removes ambiguity.",
+    "persisted": "Saved into this profile, so it survives browser changes and cache clears.",
+    "saving": "Saving…",
+    "saveError": "Save failed: {message}",
+    "modelTitle": "Enhancement model",
+    "modelHint": "When off, the current session model is used; when on, the model below is fixed.",
+    "useCustomModel": "Use a dedicated enhancement model",
+    "modelLoading": "Loading models…",
+    "modelLoadError": "Could not load the model catalog",
+    "modelPlaceholder": "Follow the session model",
+    "modelChoose": "Choose a model",
+    "savedModel": "Saved: {model} (currently disabled)"
+  },
+  "undo": {
+    "done": "Replaced",
+    "action": "Undo",
+    "close": "Dismiss undo"
+  }
+}
