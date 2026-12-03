@@ -62,17 +62,18 @@ let readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8')
 // The canonical README carries a notice telling users to switch to the alias;
 // the alias README must not tell users to switch to itself.
 readme = readme.replace(/<!-- legacy-scoped-notice:start -->[\s\S]*?<!-- legacy-scoped-notice:end -->\n?/, '')
+readme = readme.replace(/<!-- scoped-badge:start -->[\s\S]*?<!-- scoped-badge:end -->\n?/, '')
+readme = readme.replace(/<!-- scoped-install:start -->[\s\S]*?<!-- scoped-install:end -->\n?/, '')
+readme = readme.replace(/<!-- scoped-cli:start -->[\s\S]*?<!-- scoped-cli:end -->\n?/, '')
+readme = readme.replace(/<!-- alias-install:(?:start|end) -->\n?/g, '')
 readme = readme.replaceAll(scoped, alias)
 readme = readme.replaceAll('（本次）', '')
-// The canonical README advertises the alias; the alias README should not
-// repeat that block (its whole install section already names the alias).
-readme = readme.replace(/短名发行版（独立版本线[\s\S]*?```text\ndsh-prompt-editor@[^\n]*\n```\n?/, '')
 readme = readme.replace(/\n{3,}/g, '\n\n')
 // A new package should read as a first release, not as a fork with legacy
 // version history. Replace the canonical 0.5.x changelog with one consolidated
 // 0.1.0 section and remove the old roadmap entry.
 const aliasChangelog = fs.readFileSync(path.join(root, 'scripts', 'alias-changelog.md'), 'utf8')
-readme = readme.replace(/### 0\.5\.[\s\S]*?(?=## 限制)/, aliasChangelog + '\n')
+readme = readme.replace(/### 0\.[15]\.[\s\S]*?(?=## 限制)/, aliasChangelog + '\n')
 readme = readme.replace(/- \*\*0\.5\.0\*\*：.*\n/, '- **0.1.0（已完成）**：首次发布，包含上述全部能力。\n')
 const marker = '它只改草稿——**不发送、不执行**。'
 if (!readme.includes(marker)) throw new Error('README marker not found')

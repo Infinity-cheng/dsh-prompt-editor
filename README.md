@@ -1,17 +1,17 @@
 # dsh-prompt-editor
 
-[![npm version](https://img.shields.io/npm/v/@infinity_cheng/dsh-prompt-editor?logo=npm&label=npm)](https://www.npmjs.com/package/@infinity_cheng/dsh-prompt-editor)
-[![npm downloads](https://img.shields.io/npm/d18m/@infinity_cheng/dsh-prompt-editor?logo=npm&label=downloads)](https://www.npmjs.com/package/@infinity_cheng/dsh-prompt-editor)
+[![dsh-prompt-editor](https://img.shields.io/npm/v/dsh-prompt-editor?logo=npm&label=dsh-prompt-editor)](https://www.npmjs.com/package/dsh-prompt-editor)
+[![npm downloads](https://img.shields.io/npm/d18m/dsh-prompt-editor?logo=npm&label=downloads)](https://www.npmjs.com/package/dsh-prompt-editor)
+<!-- scoped-badge:start -->
+[![legacy](https://img.shields.io/npm/v/@infinity_cheng/dsh-prompt-editor?logo=npm&label=legacy)](https://www.npmjs.com/package/@infinity_cheng/dsh-prompt-editor)
+<!-- scoped-badge:end -->
 [![GitHub](https://img.shields.io/badge/GitHub-dsh--prompt--editor-181717?logo=github)](https://github.com/Infinity-cheng/dsh-prompt-editor)
 ![DSH](https://img.shields.io/badge/DSH-0.2.x-1f5f5b)
 
 <!-- legacy-scoped-notice:start -->
-> **迁移提示 / Migration notice**
+> **推荐安装：`dsh-prompt-editor@0.1.1`**
 >
-> 新包 **`dsh-prompt-editor`** 已发布，版本线从 `0.1.0` 开始：
-> https://www.npmjs.com/package/dsh-prompt-editor
->
-> 新用户请安装 `dsh-prompt-editor`。已有 `@infinity_cheng/dsh-prompt-editor` 的用户可以继续使用旧包，也可以卸载后安装新包；两个包不要同时安装。
+> 旧包 `@infinity_cheng/dsh-prompt-editor@0.5.3` 继续维护，供已有用户使用；两个包不要同时安装。
 <!-- legacy-scoped-notice:end -->
 
 **把一句“帮我搞一下”，改写成执行者不用追问的任务说明。**
@@ -37,17 +37,25 @@
 
 ### 桌面端
 
-**插件 → 添加插件**，输入包名，安装后选**立即启用**：
+<!-- alias-install:start -->
+**推荐：短名包**
+
+```text
+dsh-prompt-editor
+```
+
+当前版本 `0.1.1`，新用户优先使用这个包。
+<!-- alias-install:end -->
+
+<!-- scoped-install:start -->
+**兼容：旧 scoped 包**
+
+已有 `@infinity_cheng/dsh-prompt-editor` 用户可以继续使用旧包，更新到 `0.5.3`。
 
 ```text
 @infinity_cheng/dsh-prompt-editor
 ```
-
-短名发行版（独立版本线，功能相同，不要与 scoped 包同时安装）：
-
-```text
-dsh-prompt-editor@0.1.0
-```
+<!-- scoped-install:end -->
 
 ### 自定义插件索引
 
@@ -69,9 +77,17 @@ https://infinity-cheng.github.io/dsh-prompt-editor/market-index.json
 ### CLI（DSH 0.2.x）
 
 ```sh
-dsh plugin --profile web add @infinity_cheng/dsh-prompt-editor
+dsh plugin --profile web add dsh-prompt-editor
 dsh web
 ```
+
+<!-- scoped-cli:start -->
+旧 scoped 包仍可安装：
+
+```sh
+dsh plugin --profile web add @infinity_cheng/dsh-prompt-editor
+```
+<!-- scoped-cli:end -->
 
 ### 升级后必须重启 Host
 
@@ -266,6 +282,21 @@ Safari 验证结果。
 - Host + Client 两半；Client 是 lazy-CJS bundle，无独立构建步骤
 - Client 槽位：`conversation.input.right`、`settings.section`
 
+### 0.1.1 文档修订
+
+- README 按全新发行版整理，短名包成为推荐安装方式。
+- 功能代码与 0.1.0 相同。
+
+### 0.1.0 首次发布
+
+- 输入框「增强」按钮与 `⌘E` / `Ctrl+E` 快捷键。
+- 流式预览、对照/差异、复制、停止、撤销；选区与引用块选区。
+- Pro 自适应档案、strict、CODE_CHANGE、provider/model 单次覆盖、设置持久化。
+- 21 项结构测试；Pro 20/20 基线与 4 组盲评。
+- GitHub、MIT LICENSE、自定义插件索引、npm 短名包。
+
+### 旧 scoped 包历史（0.5.x）
+
 ### 0.5.3 迁移提示
 
 - 旧包 README 增加迁移到 `dsh-prompt-editor` 的提示。
@@ -353,7 +384,7 @@ Safari 验证结果。
 
 - **Phase 1（已完成）**：输入框按钮 + 流式预览 + 选区感知 + 设置页
 - **Phase 2（进行中）**：快捷键、引用块选区增强、设置持久化、增强专用模型、inline diff、复制/撤销/停止已完成；多 chip 边界测试、i18n/深色/窄屏、客户端自动化测试待做
-- **0.5.0**：Pro 自适应提示词、strict 最小但完整、CODE_CHANGE 防漂移、Pro vs Flash 盲评基线
+- **0.1.0（已完成）**：首次发布，包含上述全部能力。
 - **后续**：规则集切换、A/B、团队词汇表、与提示词库插件联动
 
 ## 开发
