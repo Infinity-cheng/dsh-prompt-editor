@@ -266,6 +266,12 @@ Safari 验证结果。
 - Host + Client 两半；Client 是 lazy-CJS bundle，无独立构建步骤
 - Client 槽位：`conversation.input.right`、`settings.section`
 
+### 0.5.3 迁移提示
+
+- 旧包 README 增加迁移到 `dsh-prompt-editor` 的提示。
+- 功能代码与 0.5.2 相同。
+- 短名包版本线独立，从 0.1.0 开始。
+
 ### 0.5.2 文档与索引
 
 - README 增加真实 UI 截图。
