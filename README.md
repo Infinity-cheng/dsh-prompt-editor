@@ -11,6 +11,8 @@
 
 它只改草稿——**不发送、不执行**。草稿已经清楚时返回 `UNCHANGED`；检查不通过时保留原文。
 
+![提示词增强预览](https://raw.githubusercontent.com/Infinity-cheng/dsh-prompt-editor/main/docs/screenshot.png)
+
 > **Phase 1 已完成**：输入框按钮、选区感知、SSE 流式预览、inline diff、复制、替换/撤销、停止/重试/取消、设置页。没有自动发送，也没有自动应用。
 
 ## 为什么不是“提示词扩写器”
