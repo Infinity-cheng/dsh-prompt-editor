@@ -32,6 +32,23 @@
 @infinity_cheng/dsh-prompt-editor
 ```
 
+### 自定义插件索引
+
+DSH 0.2.x 没有官方公共索引；可以先启用自定义索引，再在「发现」里添加：
+
+```text
+https://infinity-cheng.github.io/dsh-prompt-editor/market-index.json
+```
+
+步骤：
+
+1. **插件 → 实验性插件 → 启用「自定义插件索引」**
+2. 打开 **发现 → 添加索引源**
+3. 粘贴上面的 URL
+4. 搜索 `dsh-prompt-editor` 并安装
+
+索引文件在仓库的 [`docs/market-index.json`](docs/market-index.json)，图标和落地页也在 `docs/`。
+
 ### CLI（DSH 0.2.x）
 
 ```sh

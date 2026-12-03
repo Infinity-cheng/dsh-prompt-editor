@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Infinity Cheng DSH plugins",
+    "zh": "Infinity Cheng 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins maintained by Infinity-cheng for DeepSeek Harness.",
+    "zh": "Infinity-cheng 维护的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      }
+    },
+    "labels": {
+      "prompt": {
+        "title": {
+          "en": "Prompt",
+          "zh": "提示词"
+        }
+      },
+      "editor": {
+        "title": {
+          "en": "Editor",
+          "zh": "编辑器"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@infinity_cheng/dsh-prompt-editor",
+      "title": {
+        "en": "Prompt Editor",
+        "zh": "提示词增强"
+      },
+      "description": {
+        "en": "Rewrite a rough composer draft into an executable prompt with streaming preview, reference-aware selection, diff, undo and stop.",
+        "zh": "把输入框草稿改写成可执行的 prompt：流式预览、引用块选区、diff、撤销和停止。"
+      },
+      "author": "Infinity-cheng",
+      "homepage": "https://github.com/Infinity-cheng/dsh-prompt-editor",
+      "repository": {
+        "url": "https://github.com/Infinity-cheng/dsh-prompt-editor"
+      },
+      "icon": "./icon.svg",
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "prompt",
+          "prompt-engineering",
+          "prompt-editor",
+          "deepseek-harness",
+          "dsh-plugin"
+        ],
+        "labels": [
+          "prompt",
+          "editor"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1796316172,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
