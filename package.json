@@ -68,7 +68,10 @@
       "optional": true
     }
   },
-  "repository": "git+https://github.com/Infinity-cheng/dsh-prompt-editor.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Infinity-cheng/dsh-prompt-editor.git"
+  },
   "homepage": "https://github.com/Infinity-cheng/dsh-prompt-editor#readme",
   "bugs": {
     "url": "https://github.com/Infinity-cheng/dsh-prompt-editor/issues"
