@@ -39,7 +39,9 @@ if (aliasClient === client) throw new Error('client factory id not found')
 fs.writeFileSync(path.join(out, 'client.js'), aliasClient)
 
 const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
+const aliasVersion = JSON.parse(fs.readFileSync(path.join(root, 'scripts', 'alias-version.json'), 'utf8'))
 pkg.name = alias
+pkg.version = aliasVersion.version
 pkg.repository = {
   type: 'git',
   url: 'git+https://github.com/Infinity-cheng/dsh-prompt-editor.git',
@@ -61,7 +63,7 @@ const marker = '它只改草稿——**不发送、不执行**。'
 if (!readme.includes(marker)) throw new Error('README marker not found')
 readme = readme.replace(
   marker,
-  `> 这是 \`${alias}\` 独立发行版；旧包 \`${scoped}\` 仍在维护，二者不要同时安装。\n\n${marker}`,
+  `> 这是 \`${alias}\` 独立发行版，版本线从 ${aliasVersion.version} 开始（对应 scoped ${scoped}@${aliasVersion.basedOn}）。旧包仍在维护，二者不要同时安装。\n\n${marker}`,
 )
 fs.writeFileSync(path.join(out, 'README.md'), readme)
 
