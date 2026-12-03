@@ -251,6 +251,13 @@ Safari 验证结果。
 - Host + Client 两半；Client 是 lazy-CJS bundle，无独立构建步骤
 - Client 槽位：`conversation.input.right`、`settings.section`
 
+### 0.5.2 文档与索引
+
+- README 增加真实 UI 截图。
+- 增加 DSH 自定义插件索引说明和 `docs/market-index.json`。
+- `package.json` 增加短名搜索关键词 `dsh-prompt-editor`、`prompt-enhancer`。
+- 功能代码与 0.5.1 相同。
+
 ### 0.5.1 仓库与许可
 
 - 新增 GitHub 仓库：<https://github.com/Infinity-cheng/dsh-prompt-editor>。
