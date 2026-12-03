@@ -63,6 +63,9 @@ let readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8')
 // the alias README must not tell users to switch to itself.
 readme = readme.replace(/<!-- legacy-scoped-notice:start -->[\s\S]*?<!-- legacy-scoped-notice:end -->\n?/, '')
 readme = readme.replaceAll(scoped, alias)
+readme = readme.replaceAll('（本次）', '')
+const aliasChangelog = `### 0.1.0 独立发行\n\n- 首次发布 \`${alias}\`，功能对应 scoped \`${scoped}@${aliasVersion.basedOn}\`。\n- 短名包从此使用独立版本线；下面的 0.5.x 条目属于旧 scoped 包历史。\n\n`
+readme = readme.replace(/^### 0\.5\./m, aliasChangelog + '### 0.5.')
 const marker = '它只改草稿——**不发送、不执行**。'
 if (!readme.includes(marker)) throw new Error('README marker not found')
 readme = readme.replace(
