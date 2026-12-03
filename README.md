@@ -5,6 +5,15 @@
 [![GitHub](https://img.shields.io/badge/GitHub-dsh--prompt--editor-181717?logo=github)](https://github.com/Infinity-cheng/dsh-prompt-editor)
 ![DSH](https://img.shields.io/badge/DSH-0.2.x-1f5f5b)
 
+<!-- legacy-scoped-notice:start -->
+> **迁移提示 / Migration notice**
+>
+> 新包 **`dsh-prompt-editor`** 已发布，版本线从 `0.1.0` 开始：
+> https://www.npmjs.com/package/dsh-prompt-editor
+>
+> 新用户请安装 `dsh-prompt-editor`。已有 `@infinity_cheng/dsh-prompt-editor` 的用户可以继续使用旧包，也可以卸载后安装新包；两个包不要同时安装。
+<!-- legacy-scoped-notice:end -->
+
 **把一句“帮我搞一下”，改写成执行者不用追问的任务说明。**
 
 `dsh-prompt-editor` 是 [DeepSeek Harness](https://www.deepseek.com/harness/) 的宿主插件。它在输入框旁放一个「增强」按钮：把草稿改写成可执行的 prompt，先流式预览，确认后才替换；也注册同名 `enhance_prompt` 工具供 Agent 调用。

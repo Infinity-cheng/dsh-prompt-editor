@@ -58,7 +58,11 @@ if (!aliasPatch.includes(`name: '${alias}'`) && !aliasPatch.includes(`name: "${a
 }
 fs.writeFileSync(path.join(out, 'cordis.patch.yml'), aliasPatch)
 
-let readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8').replaceAll(scoped, alias)
+let readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8')
+// The canonical README carries a notice telling users to switch to the alias;
+// the alias README must not tell users to switch to itself.
+readme = readme.replace(/<!-- legacy-scoped-notice:start -->[\s\S]*?<!-- legacy-scoped-notice:end -->\n?/, '')
+readme = readme.replaceAll(scoped, alias)
 const marker = '它只改草稿——**不发送、不执行**。'
 if (!readme.includes(marker)) throw new Error('README marker not found')
 readme = readme.replace(
