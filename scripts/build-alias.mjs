@@ -64,6 +64,10 @@ let readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8')
 readme = readme.replace(/<!-- legacy-scoped-notice:start -->[\s\S]*?<!-- legacy-scoped-notice:end -->\n?/, '')
 readme = readme.replaceAll(scoped, alias)
 readme = readme.replaceAll('（本次）', '')
+// The canonical README advertises the alias; the alias README should not
+// repeat that block (its whole install section already names the alias).
+readme = readme.replace(/短名发行版（独立版本线[\s\S]*?```text\ndsh-prompt-editor@[^\n]*\n```\n?/, '')
+readme = readme.replace(/\n{3,}/g, '\n\n')
 const aliasChangelog = `### 0.1.0 独立发行\n\n- 首次发布 \`${alias}\`，功能对应 scoped \`${scoped}@${aliasVersion.basedOn}\`。\n- 短名包从此使用独立版本线；下面的 0.5.x 条目属于旧 scoped 包历史。\n\n`
 readme = readme.replace(/^### 0\.5\./m, aliasChangelog + '### 0.5.')
 const marker = '它只改草稿——**不发送、不执行**。'
