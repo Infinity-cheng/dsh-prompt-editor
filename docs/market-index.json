@@ -56,7 +56,9 @@
           "prompt-engineering",
           "prompt-editor",
           "deepseek-harness",
-          "dsh-plugin"
+          "dsh-plugin",
+          "dsh-prompt-editor",
+          "prompt-enhancer"
         ],
         "labels": [
           "prompt",

@@ -22,7 +22,9 @@
     "prompt",
     "prompt-engineering",
     "prompt-editor",
-    "prompt-rewriting"
+    "prompt-rewriting",
+    "dsh-prompt-editor",
+    "prompt-enhancer"
   ],
   "author": "infinity_cheng",
   "license": "MIT",
