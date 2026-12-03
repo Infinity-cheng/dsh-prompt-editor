@@ -1,6 +1,6 @@
 {
   "name": "@infinity_cheng/dsh-prompt-editor",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Rewrite a rough prompt draft into a clear, executable prompt in DeepSeek Harness: streaming preview, selection-aware replace, and fact-preservation checks.",
   "icon": "icon.svg",
   "type": "module",

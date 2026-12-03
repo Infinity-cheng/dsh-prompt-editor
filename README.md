@@ -232,6 +232,13 @@ Safari 验证结果。
 - Host + Client 两半；Client 是 lazy-CJS bundle，无独立构建步骤
 - Client 槽位：`conversation.input.right`、`settings.section`
 
+### 0.5.1 仓库与许可
+
+- 新增 GitHub 仓库：<https://github.com/Infinity-cheng/dsh-prompt-editor>。
+- 新增 MIT `LICENSE`，并加入 npm 发布文件。
+- `package.json` 增加 `repository`、`homepage`、`bugs` 元数据。
+- README 增加 GitHub badge 和链接。
+
 ### 0.5.0 Pro 调优与盲评
 
 - 内置 `deepseek-official/deepseek-v4-pro` 自适应档案：temperature 0.12、4x/1800 字符上限、超长重试。
